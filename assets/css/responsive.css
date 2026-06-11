@@ -1,0 +1,361 @@
+/* ============================================================
+   CodeConnect — Responsive (responsive.css)
+   Media queries for all breakpoints
+   ============================================================ */
+
+/* ─── 1200px and below — Narrow right sidebar ─────────── */
+@media (max-width: 1200px) {
+    .sidebar-right {
+        width: 280px;
+    }
+
+    .landing-left {
+        padding: 40px 50px;
+    }
+
+    .landing-title {
+        font-size: 2.5rem;
+    }
+}
+
+/* ─── 1024px and below — Hide right sidebar ───────────── */
+@media (max-width: 1024px) {
+    .sidebar-right {
+        display: none;
+    }
+
+    .main-content {
+        border-right: none;
+        max-width: 100%;
+    }
+
+    .sidebar-left {
+        width: 72px;
+        padding: 20px 8px;
+        align-items: center;
+    }
+
+    .nav-logo span,
+    .nav-item .nav-label,
+    .sidebar-user-info,
+    .nav-btn-post span {
+        display: none;
+    }
+
+    .nav-logo {
+        justify-content: center;
+        padding: 8px;
+    }
+
+    .nav-item a,
+    .nav-item button {
+        justify-content: center;
+        padding: 12px;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+    }
+
+    .nav-btn-post {
+        width: 50px;
+        height: 50px;
+        padding: 0;
+        border-radius: 50%;
+    }
+
+    .sidebar-user {
+        justify-content: center;
+        padding: 8px;
+    }
+
+    .sidebar-user-avatar {
+        width: 36px;
+        height: 36px;
+    }
+
+    .conversations-list {
+        width: 80px;
+    }
+
+    .conversation-info,
+    .conversation-time {
+        display: none;
+    }
+
+    .conversation-item {
+        justify-content: center;
+        padding: 12px;
+    }
+}
+
+/* ─── 768px and below — Mobile layout ─────────────────── */
+@media (max-width: 768px) {
+    .sidebar-left {
+        display: none;
+    }
+
+    .sidebar-left.mobile-open {
+        display: flex;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 280px;
+        height: 100%;
+        z-index: var(--z-modal);
+        background: var(--bg-secondary);
+        padding: 20px;
+        animation: slideInLeft 0.3s ease;
+    }
+
+    .sidebar-left.mobile-open .nav-label,
+    .sidebar-left.mobile-open .nav-logo span,
+    .sidebar-left.mobile-open .sidebar-user-info {
+        display: block;
+    }
+
+    .sidebar-left.mobile-open .nav-item a,
+    .sidebar-left.mobile-open .nav-item button {
+        width: auto;
+        height: auto;
+        border-radius: var(--radius-full);
+        padding: 12px 16px;
+        justify-content: flex-start;
+    }
+
+    .sidebar-left.mobile-open .nav-btn-post {
+        width: 100%;
+        height: auto;
+        padding: 14px;
+        border-radius: var(--radius-full);
+    }
+
+    .sidebar-left.mobile-open .nav-btn-post span {
+        display: inline;
+    }
+
+    .mobile-nav-toggle {
+        display: flex;
+    }
+
+    .main-content {
+        border: none;
+    }
+
+    .app-layout {
+        flex-direction: column;
+    }
+
+    /* Landing page mobile */
+    .landing-page {
+        flex-direction: column;
+    }
+
+    .landing-left {
+        padding: 40px 24px;
+        min-height: auto;
+    }
+
+    .landing-left::before {
+        display: none;
+    }
+
+    .landing-right {
+        padding: 40px 24px;
+        border-left: none;
+        border-top: 1px solid var(--border);
+    }
+
+    .landing-title {
+        font-size: 2rem;
+    }
+
+    .login-card {
+        padding: 24px;
+    }
+
+    /* Profile */
+    .profile-banner {
+        height: 150px;
+    }
+
+    .profile-actions {
+        position: static;
+        margin-top: 12px;
+    }
+
+    /* Messages mobile */
+    .messages-layout {
+        flex-direction: column;
+    }
+
+    .conversations-list {
+        width: 100%;
+        max-height: 40vh;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .conversation-info,
+    .conversation-time {
+        display: block;
+    }
+
+    /* Post composer */
+    .composer-textarea {
+        font-size: 16px; /* Prevent iOS zoom */
+    }
+
+    /* Modal */
+    .modal {
+        width: 100%;
+        max-width: 100%;
+        max-height: 100vh;
+        border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+        position: fixed;
+        bottom: 0;
+    }
+
+    /* Page header */
+    .page-header {
+        padding-left: 60px;
+    }
+
+    /* Toast */
+    .toast-container {
+        bottom: 16px;
+        right: 16px;
+        left: 16px;
+    }
+
+    .toast {
+        min-width: auto;
+        max-width: 100%;
+    }
+
+    /* Chat */
+    .chat-bubble {
+        max-width: 85%;
+    }
+
+    .scroll-top-btn {
+        bottom: 24px;
+        right: 24px;
+    }
+}
+
+/* ─── 480px and below — Small mobile ──────────────────── */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    .landing-title {
+        font-size: 1.75rem;
+    }
+
+    .landing-subtitle {
+        font-size: 1rem;
+    }
+
+    .login-card {
+        padding: 20px;
+    }
+
+    .post-card {
+        padding: 12px 16px;
+    }
+
+    .post-avatar {
+        width: 40px;
+        height: 40px;
+    }
+
+    .composer {
+        padding: 12px 16px;
+    }
+
+    .composer-avatar {
+        width: 40px;
+        height: 40px;
+    }
+
+    .composer-textarea {
+        font-size: 16px;
+    }
+
+    .page-header {
+        padding: 10px 12px 10px 56px;
+    }
+
+    .page-header-info h2 {
+        font-size: 1.1rem;
+    }
+
+    .avatar-xl {
+        width: 96px;
+        height: 96px;
+    }
+
+    .profile-header {
+        margin-top: -48px;
+    }
+
+    .onboarding-card {
+        padding: 24px;
+    }
+
+    .modal-body {
+        padding: 16px;
+    }
+
+    .settings-section {
+        padding: 16px;
+    }
+}
+
+/* ─── 320px — Minimum supported ───────────────────────── */
+@media (max-width: 320px) {
+    .landing-title {
+        font-size: 1.5rem;
+    }
+
+    .btn {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+
+    .btn-lg {
+        padding: 12px 24px;
+    }
+
+    .post-actions {
+        gap: 0;
+    }
+
+    .post-action-btn {
+        padding: 6px 6px;
+        font-size: 12px;
+    }
+}
+
+/* ─── Print styles ────────────────────────────────────── */
+@media print {
+    .sidebar-left,
+    .sidebar-right,
+    .mobile-nav-toggle,
+    .scroll-top-btn,
+    .toast-container,
+    .composer,
+    .post-actions {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    .main-content {
+        border: none;
+    }
+}
